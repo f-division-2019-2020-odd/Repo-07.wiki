@@ -10,15 +10,12 @@ Existing solutions are many but those are mostly man dependent.they consist a la
 our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
 which should be also realible , stable for many years , lesser cost, easy to use....etc
 
-1} DOUBLE CONE BLENDER
+1} # # # DOUBLE CONE BLENDER
 Functions: This machine mixes the species properly. species and snacks are transfered from the loaded hoppers by sucction pressure of vaccum pump and the mixed snacks are taken outside from the outlet.this machine ,akes a better impact on the industrial working people or indutry it increases benifit for industry it reduces the working time.it overall benifited for everyone
 Components:Blenders,loaded,hoppers,controlling system
 Sub components:motor,vaccum pump,inlet,outlet
-Links: 
+Links: https://www.inoxpa.in/products/product/double-cone-solids-blender
   
-
-
-
 
 
 

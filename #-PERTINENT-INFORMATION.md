@@ -9,14 +9,23 @@ Design an snacks masala mixing machine that should be easy to use,stable and cos
 Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs  man for putting snacks with required of masala into the drum.
 our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
 which should be also realible , stable for many years , lesser cost, easy to use....etc
-
-1} # # # DOUBLE CONE BLENDER
-Functions: This machine mixes the species properly. species and snacks are transfered from the loaded hoppers by sucction pressure of vaccum pump and the mixed snacks are taken outside from the outlet.this machine ,akes a better impact on the industrial working people or indutry it increases benifit for industry it reduces the working time.it overall benifited for everyone
-Components:Blenders,loaded,hoppers,controlling system
-Sub components:motor,vaccum pump,inlet,outlet
-Links: https://www.inoxpa.in/products/product/double-cone-solids-blender
-  
-
+***
+# # # COMPONENTS AND SUBCOMPONENTS NEEDED
+|Components|Subcomponents|
+|--|--|
+|Containers to store snacks and masala|ac or dc motors| 
+|Drum like semi-spherical container|Arduino board|
+|strands|wire|
+|small wheels|plough|
+|Nut bolts|  
+***
+# # # INFORMATION COLLECTED BY VARIOUS SOURCES
+|SI NO|Electrical components|Mechanical components|Working principle|
+|--|--|--|--|
+|1|ac or dc motors|drum like stainless steel container|by continuously rotating vertically|
+ 
+   
+   
 
 
 

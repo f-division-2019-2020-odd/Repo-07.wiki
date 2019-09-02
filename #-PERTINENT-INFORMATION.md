@@ -23,7 +23,40 @@ which should be also realible , stable for many years , lesser cost, easy to use
 |SI NO|Electrical components|Mechanical components|Working principle|
 |--|--|--|--|
 |1|ac or dc motors|drum like stainless steel container|by continuously rotating vertically|
- 
+|2|Controllers|strands|by rotating horizontally|
+|3|Sensors|collecting container|  |
+***
+# # # INFORMATION ABOUT THE USING COMPONENTS
+ 1.AC motors:
+An AC motor is an electric motor driven by an alternating current (AC). The AC motor commonly consists of two basic parts, an outside stator having coils supplied with alternating current to produce a rotating magnetic field, and an inside rotor attached to the output shaft producing a second rotating magnetic field.
+![](https://upload.wikimedia.org/wikipedia/commons/8/89/Electric_motor.gif)
+
+
+2.Arduino bord:
+Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.
+![](https://www.elektor.com/media/catalog/product/cache/5aecc2ae48b591a3e968dda6cd39fd62/a/r/arduino-r3.jpg)
+
+
+3.Sensors:
+A sensor is a device that detects and responds to some type of input from the physical environment. ... The output is generally a signal that is converted to human-readable display at the sensor location or transmitted electronically over a network for reading or further processing.
+![](https://www.seeedstudio.com/media/catalog/product/cache/9d0ce51a71ce6a79dfa2a98d65a0f0bd/h/t/httpsstatics3.seeedstudio.comseeedfile2018-07bazaar881471_2.jpg)
+
+
+
+
+4. Masala blending machine:
+The Masala Blending Machine is an efficient and versatile blending machine for mixing of dry granules & powders homogeneously. Approximately two third of the volume of the container of Ribbon Blender is filled to ensure proper mixing.
+![](https://4.imimg.com/data4/VI/RU/MY-2379833/batch-mixer-500x500.jpg)
+
+5.Nuts and bolts:
+A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.
+
+ Bolts are for the assembly of two unthreaded components, with the aid of a nut. Screws in contrast are used in components which contain their own thread, and the screw may even cut its own internal thread into them. Many threaded fasteners can be described as either screws or bolts, depending on how they are used.
+![](https://5.imimg.com/data5/OR/MT/MY-5456983/titanium-nuts-and-bolts-500x500.jpg)
+
+
+
+
    
    
 

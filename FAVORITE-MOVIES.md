@@ -2,9 +2,9 @@ FAVORITE MOVIES
 
 |MOVIES|RATING|
 |--|--|                                
-| SAHOO|4.5|
+| SAHOO|2|
 | WAR|5|
-| KABIR SINGH|3.5|
+| KABIR SINGH|4.9|
 | DANGAL|   
 
 ***        

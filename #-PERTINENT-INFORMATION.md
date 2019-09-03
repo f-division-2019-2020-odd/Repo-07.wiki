@@ -44,8 +44,7 @@ small wheels|plough|
 
 
 ### 4. Masala blending machine:
-### The Masala Blending M
-### achine is an efficient and versatile blending machine for mixing of dry granules & powders homogeneously. Approximately two third of the volume of the container of Ribbon Blender is filled to ensure proper mixing.
+### The masala blending Machine is an efficient and versatile blending machine for mixing of dry granules & powders homogeneously. Approximately two third of the volume of the container of Ribbon Blender is filled to ensure proper mixing.
 ![](https://4.imimg.com/data4/VI/RU/MY-2379833/batch-mixer-500x500.jpg)
 
 ### 5.Nuts and bolts:

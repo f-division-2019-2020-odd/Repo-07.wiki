@@ -54,12 +54,11 @@ small wheels|plough|
  ### Bolts are for the assembly of two unthreaded components, with the aid of a nut. Screws in contrast are used in components which contain their own thread, and the screw may even cut its own internal thread into them. Many threaded fasteners can be described as either screws or bolts, depending on how they are used.
 ![](https://5.imimg.com/data5/OR/MT/MY-5456983/titanium-nuts-and-bolts-500x500.jpg)
 
+##  LINKS FOR INTRUSTING VIDEOS:
 
-
-
-
-   
-   
+*       https://www.youtube.com/watch?v=bLuYtzUGP40
+*       https://www.indiamart.com/proddetail/namkeen-masala-mixer-16670725033.html
+*       https://www.youtube.com/watch?v=2Iod3cr893U   
 
 
 

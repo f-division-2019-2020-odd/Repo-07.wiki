@@ -22,7 +22,7 @@ Based on the information given the following table explains requirements needed 
 |--|--|
 |Objectives|The machine should be light weighted ,ecofriendly ,stable,have a solar power connection,should mix snacks with desired masala,to be used in restaurants,malls and road sides and should costs less| 
 |Constraints|It should be costing less than 2000Rs,shold be compact as 2*2ft and it should store at least 3 masalas,time for mixing snacks with masala should be within 1min 30secs of 100g of snacks|
-|Funtions|The device should be portable .the machinne should be run through batteries|
+|Funtions|The device should be able to mix snacks and masala properly,controlling  of opening and closing of storage container of snacks and masala for mixing process and it should able dispense the output|
 ***
 Observations:
 1. Ecofriendly

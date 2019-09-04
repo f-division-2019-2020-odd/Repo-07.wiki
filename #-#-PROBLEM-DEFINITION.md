@@ -1,18 +1,18 @@
 # # Problem definition
-Innovators: Pavankumar,Gulamemustafa,shreedhar,Rizwan.
+###  Innovators: Pavankumar,Gulamemustafa,shreedhar,Rizwan.
 
-Users: Restaurant chiefs
+### Users: Restaurant chiefs
 
 |SI.NO|QUESTIONS |ANSWERS|OBEJECTIVES\CONSTRAINTS\FUNCTIONS|
 |--|--|--|--|
 |1|Where do you want to use this snacks masala mixer machine ? |in restaurants , malls and at road sides|objective|
 |2|what is your budget for this machine?|around 2000Rs|constraint|
-|3|In how much space you would like to keep this machine|it should occupy area of 2*2 feets that it can be easily portable|constraint|
+|3|In how much space you would like to keep this machine|it should occupy area of 2*2*3feets that it can be easily portable|constraint|
 |4|Do you want it to be portable?|yes that is must |function|
 |5|Do you want to run your machine by batteries?|No just a wire to plugin switch board,because it may increase the cost|functionality|
 |6|Do have something to say about weight?|A light weight one would be better somewhere around 4kg and durable|objective|
-|7|How much types of masala do you want to mix with snacks|around 3 to 4types|constraint|
-|8|Time to mix snacks with masala ?|it is very important it should mix it  within 1 min 30 sec |constraint|
+|7|How much types of masala do you want to mix with snacks|around 2 to 3types|constraint|
+|8|Time to mix snacks with masala ?|it is very important it should mix it  within 2 min |constraint|
 |9|Do you want your machine to have solar power connection?|yes..in the absence of electricity it will work on|objective|
 |10|Height of the machine?|should be of 3feet|constraint|
 ***
@@ -24,9 +24,32 @@ Based on the information given the following table explains requirements needed 
 |Constraints|It should be costing less than 2000Rs,shold be compact as 2*2ft and it should store at least 3 masalas,time for mixing snacks with masala should be within 1min 30secs of 100g of snacks|
 |Funtions|The device should be able to mix snacks and masala properly,controlling  of opening and closing of storage container of snacks and masala for mixing process and it should able dispense the output|
 ***
-Observations:
-1. Ecofriendly
+### # Observations:
+1. Eco-friendly
 1. light weight
 1. low cost
 1. stable
+***
+
+|Goals|Eco-friendly|Light weight and compact|Low cost|stable|Score|
+|--|--|--|--|--|--|
+|Eco-friendly|***|1|1|0|2|
+|Light weight and compact|0|***|1|0|1|
+|low cost|0|0|***|0|0|
+|stable|1|1|1|***|3|
+
+# Problem definition versions:
+Based on the priorities of the objectives,the constraints and the functions it must perform the versions of the problem definition of different versions are stated below:-
+***
+# 1.3 Framing the objectives
+* Design a snacks masala mixing machine that is eco-friendly or easy to use.
+* The device should be lightweight,compact and should be movable.
+* The machine should be stable always and costs less.
+* should mix the desired masala with snacks.
+***
+# # Version 1.1
+
+### "Design a snacks masala mixing machine that should mix snacks with desired masala and should be at an affordable price and Eco-friendly.the device must be lightweight and compact and should be movable.The device stable and durable"
+
+
 

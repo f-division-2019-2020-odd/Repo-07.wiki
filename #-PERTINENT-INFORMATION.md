@@ -1,6 +1,26 @@
 # # NEED STATEMENT -
 ###   A restaurent serves a variety of snacks on their evening menu the guests desire different types and level of species on the snacks. the cheif wants an automated solution that can help the guests to select the desired type and level of species for any snacks and species should be mixed by the machine consistently before serving...
 ***
+## Introduction-
+  Namkeen masala mixing machine it is a machine which works based on our convinience,namkeen mixture machine is operated smoothly with no pollution,applied to mix different dry powder and granules materials uniformly. this machine having fast mixing speed and good mixing effect. for this machine preparation we both mechanical as well as electrical parts the mechanical used such as motors,nut bolts,etc... and electrical such like sensors and audino kits and many more, this machine not much expensive it is much benifited to the peoples who were using it ,it costs very low but benifit is huge.
+
+1)# # what kind of information sources are to be selected?
+***
+#   Youtube images
+![](https://i.ytimg.com/vi/2Iod3cr893U/maxresdefault.jpg)
+This is a namkeen mixture machine is operated smoothly with no pollution, applied to mix different dry powder and granules materials uniformly. This machine having fast mixing speed and good mixing effect.application namkeen mixture is suitable for various namkeen & snacks mixing,which is widely applied in ready mix packing food 
+***
+2)# What are the existing solutions to the problems?
+
+
+
+
+
+
+
+
+
+
 
 
 ***

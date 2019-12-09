@@ -26,7 +26,8 @@ void setup() {
   Serial.begin(9600);// put your setup code here, to run once:
 }
 
-void loop() {
+void loop()
+ {
 int IR_state=digitalRead(7);
   Serial.println(IR_state);
   
@@ -37,7 +38,7 @@ int IR_state=digitalRead(7);
   }
   else if(IR_state==0)
   {
-digitalWrite(11,LOW);
+  digitalWrite(11,LOW);
   digitalWrite(12,HIGH); 
   delay(10000);
   
@@ -49,5 +50,6 @@ digitalWrite(11,LOW);
   digitalWrite(12,LOW); 
   delay(1000); 
 }
+
 # photo
 ![](https://github.com/f-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2013.38.01.jpeg?raw=true)

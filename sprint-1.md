@@ -20,3 +20,4 @@ Spatial Interaction - The linkages of Servo1 and Servo2 are interconnected throu
 
 # program
 # photo
+![](https://github.com/f-division-2019-2020-odd/Repo-07/blob/master/WhatsApp%20Image%202019-12-09%20at%2013.38.01.jpeg?raw=true)
